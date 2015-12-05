@@ -49,7 +49,31 @@ Not pure authoritative server : the user navigation is processed on the user sid
 ##Object creation
 Use Unity 5 to create objects.
 
-#Entities
+Guidelines :
+* Keep your sub-object count the less you can.
+* Parent everything to one root GameObject, make a prefab and export to an Asset Bundle.
+* Keep your Asset Bundle size small, because every object needs to be downloaded by every client (but we have a Cache, so the Object will be downloaded only once!)
+* Work only in your folder (Assets/<pseudo>/). This will make easier an export and a merge of your work into another Unity project..
+* Put all your scripts (if you have) into one namespace.
+If you are not using scripts, this should work, but if you are writing your own scripts, send them to me (jonathan@free.fr) because they need to be compiled in the main App.
+
+###Custom scripts
+Actual scripts can not be included to Asset Bundles (only references).
+Objects can reference existing scripts, but a new script, for now, needs to be included in the viewer app to be available in the system. Workaround would be to build a .NET assembly using Mono Develop or Microsoft Visual Studio and use .NET reflection to make it available at runtime but still needs some work, and would give unlimited access to the scripts, which is something that needs to be taken care of. For now, this is not allowed. So the viewer needs to be recompiled as soon as we wants a new script to be used.
+More here : http://docs.unity3d.com/Manual/scriptsinassetbundles.html
+
+###Upload to the platform
+* Create a prefab by dragging an object from your scene to your project Assets.
+* Right Click->Export New Atlantis Asset Bundle, save file to disk.
+* Put the generated .unity3d file in the Viewer Bundles/ folder.
+* Start the Viewer, and then go to MyNA->Import a new Asset...
+
+##How to run or build the New Atlantis Viewer
+* Install the SDK in your Unity project
+* Open the NewAtlantis/Core/Scenes/NewAtlantisViewerX scene and build it for standalone (Mac, Windows, Linux).
+* If want to test your own custom scripts, you can use this scene, your loaded objects will work.
+
+#New Atlantis entities
 
 ##Space
 A space is a container for objects.
@@ -57,3 +81,8 @@ Space has nothing inside at start, and has an unlimited size. But the visitor is
 
 ##Object
 An object is any Unity3D objet exported as an Asset Bundle, and put into a space at a given location/orientation. By default, objects are created at the origin, but can then be moved or rotated by the owner.
+
+##Tool
+A tool is a standard built-in object that a visitor can use to do an action.
+
+
