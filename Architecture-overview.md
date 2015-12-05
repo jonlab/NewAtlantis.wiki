@@ -84,5 +84,17 @@ An object is any Unity3D objet exported as an Asset Bundle, and put into a space
 
 ##Tool
 A tool is a standard built-in object that a visitor can use to do an action.
+Current tool list...
+
+##Components
+A component is a standard script that a creator can attach to an object (and then export this object).
+* trigerring on trigger and collide.
+* * sound
+* * particle
+* * animation
+* * ...
+* Teleporter
+* Physics parameter changing (gravity, time scale...)
+...
 
 
