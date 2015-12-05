@@ -79,8 +79,8 @@ More here : http://docs.unity3d.com/Manual/scriptsinassetbundles.html
 A space is a container for objects.
 Space has nothing inside at start, and has an unlimited size. But the visitor is spawned at (0,0,-10) at start, looking at the origin.
 
-##Object
-An object is any Unity3D objet exported as an Asset Bundle, and put into a space at a given location/orientation. By default, objects are created at the origin, but can then be moved or rotated by the owner.
+##Asset/Object
+An asset/object is any Unity3D objet exported as an Asset Bundle, and put into a space at a given location/orientation. By default, objects are created at the origin, but can then be moved or rotated by the owner.
 
 ##Tool
 A tool is a standard built-in object that a visitor can use to do an action.
