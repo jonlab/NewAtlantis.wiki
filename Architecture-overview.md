@@ -24,11 +24,30 @@ We are using the authoritative server scheme, meaning that basically the server 
 ##Master server, Facilitor and NAT punchthrough
 Anybody should be able to start a New Atlantis server.
 Thanks to the Unity « Master Server » and the « Facilitator server », we should not have to worry about NAT addresses, firewalls, ports forwarding and server publicity.
-The clients could be able to ask for the current running servers (in the real world) and the servers could be able to register to this Master server (Hey ! I am running a server !).
+The clients are able to ask for the current running servers (in the real world) and the servers are able to register to this Master server (Hey ! I am running a server !).
 We can use at start the default Unity Master server, located at 67.225.180.24, but source code is available and we will be able to setup our own in the future (Volunteers?).
 Of course, in case of an event we could as well not use this and connect to an hard-coded IP.
+EDIT : deprecated since Unity 5.1 ?
 
+##Multiplayer synchronization
+There are several ways to synchronize several clients together (so that they interact in the same world).
+All involve more or less an authoritative server scheme : 
+the server runs the entire logic (physics, collisions, objects creations...) and the clients run an « headless » version of the same scene.
+This is not so easy to do with user-created content, because Unity was not designed that way (Second Life was designed that way).
+User could do very complex things in script, very hard to synchronize ! (for example, generate a complex mesh each frame).
+2 approaches are being tested : Passive synchronization (On the server, watch the state of entities, and report any changes to clients - An AudioSource started to play on the server ? We start this AudioSource on the clients) and Active synchronization (The user (you) need to be aware that there is a Synchronization and implement the appropriate code to achieve this : Split the script in 2 parts : the logic part, and the rendering / deterministic part. The Server must be able to run the logic and send the state to the clients.)
 
+We use the Unity built-in Network system (now deprecated since Unity 5.1 !) : http://docs.unity3d.com/Manual/net-HighLevelOverview.html
+NetworkViews are automatically attached to all the GameObject to synchronize, and give us the synchronization we need :
+State synchronization (basically transform : position/rotation/scale, but not only) : The server tell the clients that this Cube is now there !
+
+Remote Procedure Calls : synchronized actions :
+Spawn a cube at that position, Download an Asset Bundle from the server, Create an avatar...
+
+Not pure authoritative server : the user navigation is processed on the user side and Avatar position is sent to everybody and user camera position is not synchronized and remain local.
+
+##Object creation
+Use Unity 5 to create objects.
 
 #Entities
 
