@@ -24,6 +24,12 @@ _Push, pull, grab,and other physical interactions._
 * Push : push the object in front.
 * Pull : pull the object in front.
 * Grab and move : grab and move the object in front.
+* Grab and Throw  @mouse, …. 
+           Click to grab the whole OBJECT
+           Move mouse to displace object
+           Unclick without moving to fix position 
+           Move mouse and release click to throw
+	           throwing force = relative velocity when unclick
 
 ### Create / Throw category
 _Throw or create an object in front of the avatar (force can be higher if the user maintains the Action button longer._
@@ -33,6 +39,7 @@ _Throw or create an object in front of the avatar (force can be higher if the us
 * Audio source / Oscillator ?
 * ...
 
+
 ### Misc category ?
 _What doest not fit in the other categories ?_
 * Flashlight : switch on/off a flashlight (spotlight).
@@ -40,6 +47,8 @@ _What doest not fit in the other categories ?_
 * GPS : displays the current XYZ position and Space name.
 * Compass : displays the current distance and angle of entities in the Space.
 * Sonar : spherical or planar beam (?) that moves at a specific speed and until it reaches a max distance. The beam activates entities (plays sound ? collide ?).
-
+* Ball roll : roll a sphere in front of the AVATAR
+* Walker tool : walk with hi heels (woman) or hard heels (man) noisy shoes
+* Guide Flag : displaying and animating (enhancing, moving and hooting) a big coloured flag with the avatar's name when guiding a group of other avatar.
 
 
