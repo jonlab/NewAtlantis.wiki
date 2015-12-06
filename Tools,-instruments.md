@@ -1,5 +1,8 @@
 ### Helps category
 * Wireless receiver : with this the avatar can listen to Wireless emitters that are nearby.
+* Limiter / compressor ?
+* LP filter ?
+* Reverb ?
 
 ### Play Audio category
 * Sparkle : plays a "sparkle" short impulse sound, useful to test acoustic of spaces.
@@ -10,6 +13,7 @@
 * Wood stick
 * Hand
 * Hammer
+* Brush
 * ...
 
 ### Physics interaction category
@@ -21,7 +25,7 @@
 * Cube
 * Sphere
 * Trunk : a trunk is able to record and playback a short sound.
-* Oscillator ?
+* Audio source / Oscillator ?
 * ...
 
 ### Misc category ?
