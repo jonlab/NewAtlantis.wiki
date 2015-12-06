@@ -1,15 +1,18 @@
 ### Helps category
+_The Help is a device set to the ear that changes perception._
 * Wireless receiver : with this the avatar can listen to Wireless emitters that are nearby.
 * Limiter / compressor ?
 * LP filter ?
 * Reverb ?
 
 ### Play Audio category
+_Plays a sound._
 * Sparkle : plays a "sparkle" short impulse sound, useful to test acoustic of spaces.
 * Honk : plays the avatar "signature" honk sound.
 * Synth ???
 
 ### Hit category
+_Hit in front of the avatar with an object._
 * Wood stick
 * Hand
 * Hammer
@@ -17,11 +20,13 @@
 * ...
 
 ### Physics interaction category
+_Push, pull, grab,and other physical interactions._
 * Push : push the object in front.
 * Pull : pull the object in front.
 * Grab and move : grab and move the object in front.
 
 ### Create / Throw category
+_Throw or create an object in front of the avatar (force can be higher if the user maintains the Action button longer._
 * Cube
 * Sphere
 * Trunk : a trunk is able to record and playback a short sound.
@@ -29,6 +34,7 @@
 * ...
 
 ### Misc category ?
+_What doest not fit in the other categories ?_
 * Flashlight : switch on/off a flashlight (spotlight).
 * Camera : take a screenshot of the current 3D camera.
 * GPS : displays the current XYZ position and Space name.
