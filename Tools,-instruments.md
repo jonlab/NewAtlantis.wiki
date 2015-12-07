@@ -47,7 +47,7 @@ _What doest not fit in the other categories ?_
 * GPS : displays the current XYZ position and Space name.
 * Compass : displays the current distance and angle of entities in the Space.
 * Sonar : spherical or planar beam (?) that moves at a specific speed and until it reaches a max distance. The beam activates entities (plays sound ? collide ?).
-* Ball roll : roll a sphere in front of the AVATAR
+* Ball roll : roll a sphere in front of the AVATAR (Pet objects : various objects could be attached to the AVATAR)
 * Walker tool : walk with hi heels (woman) or hard heels (man) noisy shoes
 * Guide Flag : displaying and animating (enhancing, moving and hooting) a big coloured flag with the avatar's name when guiding a group of other avatar.
 
