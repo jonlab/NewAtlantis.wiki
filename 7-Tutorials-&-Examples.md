@@ -24,6 +24,15 @@ Na_object optimisation:
 
 
 ## Importing it into a NewAtlantis SPACE
+•  Unity Build Settings must be set to PC, Mac & Linux Standalone
+![BuildSettings](http://rolandcahen.eu/_LINKED_IMAGES/NA_BuildSettings.png)
+• Open MyNA Tab
+![MyNA tab](http://rolandcahen.eu/_LINKED_IMAGES/NA_MyNa.png)
+Click on "Import a New Asset in my Library" to access to the import window
+![ImportNewAssset](http://rolandcahen.eu/_LINKED_IMAGES/NA_ImportNewAsset.png)
+
+Choose Public or Private
+It is very important to rename your NA_OBJECT to the good name everybody will see.
 
 ## Sharing and playing with guests
 
