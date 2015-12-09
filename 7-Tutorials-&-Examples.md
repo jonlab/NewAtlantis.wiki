@@ -3,10 +3,11 @@
 ## Adding a sound to an GameObject in Unity
 
 ## Exporting a NewAtlantis_OBJECT
-Create an GameObject using standard Unity components, standard NA scripts from the NA_SDK
-Single parent (create empty and put all in except light, cameras …)
-Name object
-Make a prefab (drag and drop in Asset)
+In a Unity3D project (which includes the NewAtlantis_SDK):
+- Create an GameObject using standard Unity components, standard NA scripts from the [NewAtlantis_SDK](https://github.com/jonlab/NewAtlantis)
+- Include everything in a single parent GameObject (create empty and put all in except light, cameras …)
+- Give a proper name to the Parent GameObject
+- Create a prefab with the Parent GameObject (drag and drop in the Asset tab)
 
 Composants de mise en forme et d’optimisation:
 *  add Cartel
@@ -35,4 +36,3 @@ Triggering a sound on entering a zone
 Using reverberation
 
 Mixing loops
-
