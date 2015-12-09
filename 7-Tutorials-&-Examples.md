@@ -31,8 +31,10 @@ Na_object optimisation:
 Click on "Import a New Asset in my Library" to access to the import window
 ![ImportNewAssset](http://rolandcahen.eu/_LINKED_IMAGES/NA_ImportNewAsset.png)
 
-Choose Public or Private
-It is very important to rename your NA_OBJECT to the good name everybody will see.
+- Choose the object you would like to import within the OBJECTS found in you personal Bundles folder
+- Choose to make it Public or Private : only Public OBJECTS will be visible in the Public OBJECTS LIBRARY.
+
+**! It is very important to rename your NA_OBJECT to the good name everybody will see.**
 
 ## Sharing and playing with guests
 
