@@ -1,1 +1,1 @@
----
+Scripting methods gives technical information for developers in order to add new behaviours, tools and features to the application using scripts 
