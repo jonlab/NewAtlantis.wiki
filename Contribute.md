@@ -18,6 +18,7 @@ _You can contribute in different ways :_
 * Create a prefab and export as an Asset Bundle. Save it to your "Bundles" directory.
 * Start the New Atlantis Viewer and login.
 * Go to "MyNA" tab and click on "import a new asset to my library".
+* If you make your asset public then everyone will be able to use it in their own Spaces.
 
 ## Write a camera system.
 * Start a Unity 5 project and import the New Atlantis package.
@@ -25,6 +26,7 @@ _You can contribute in different ways :_
 * Derive from **NACamera** instead of MonoBehaviour.
 * Implement your camera logic.
 * Attach to the Viewer GameObject in the Viewer scene and configure it.
+* Test it !
 
 ## Write a Tool/instrument.
 * Start a Unity 5 project and import the New Atlantis package.
@@ -32,4 +34,4 @@ _You can contribute in different ways :_
 * Derive from **NAToolBase** instead of MonoBehaviour.
 * Implement your tool logic. you have to override at least method **Action()**.
 * Attach to the Viewer GameObject in the Viewer scene and configure it.
-
+* Test it !
