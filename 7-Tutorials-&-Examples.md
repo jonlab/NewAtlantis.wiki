@@ -13,11 +13,14 @@ In a Unity3D project (which includes the NewAtlantis_SDK):
 This folder will gather all your Na_AssetBundles and will make them visible from the viewer to upload them to the platform.
 
 Na_object optimisation:
+* Check that your NA_OBJECT does never weigh more than 7Mo and preferably less, for the smallest OBJECTS will work best.
 * Convert .wav files in mp3 (192kbs is a good quality sound mp3)
+* Set the roll offs and max distance of all audio sources preferably to the limits or surrounding of the OBJECTS, unless you want your OBJECT to be heard far away.
 * Reduce the size of your textures to 256pix
-* add Cartel
+* add Cartel to present your work (see Cartel description)
 * add Activate/deactivate, start and stop all sounds
-Verifier poids du fichier .unity3D > 7Mo
+
+
 
 
 
