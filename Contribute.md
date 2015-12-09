@@ -27,7 +27,7 @@ _You can contribute in different ways :_
 * Attach to the Viewer GameObject in the Viewer scene and configure it.
 
 ## Write a Tool/instrument.
-Start a Unity 5 project and import the New Atlantis package.
+* Start a Unity 5 project and import the New Atlantis package.
 * Create a C# script.
 * Derive from **NAToolBase** instead of MonoBehaviour.
 * Implement your tool logic. you have to override at least method **Action()**.
