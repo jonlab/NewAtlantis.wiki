@@ -3,7 +3,10 @@ There are three modes of usage for NewAtlantis:
 * Visiting
 * Creating
 * Developping
-This chapter presents Visiting
+
+
+
+#This chapter presents Visiting
 
 # NewAtlantis Viewer
 The NewAtlantis Viewer is an application which allows to connect to NewAtlantis World. 
