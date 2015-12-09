@@ -6,6 +6,8 @@
 In a Unity3D project (which includes the NewAtlantis_SDK):
 - Create an GameObject using standard Unity components, standard NA scripts from the [NewAtlantis_SDK](https://github.com/jonlab/NewAtlantis)
 - Include everything in a single parent GameObject (create empty and put all in except light, cameras …)
+!! no lights except small ones attached to the object, but no directional lights included
+!! no camera, for the camera is the AVATAR one. (all other cameras should be destroyed!)
 - Give a proper name to the Parent GameObject
 - Create a prefab with the Parent GameObject (drag and drop in the Asset tab)
 - Right click / Export a Na_AssetBundle dans Dossier Bundles (this menu item will only appear if the NewAtlantis_SDK is installed)
@@ -21,12 +23,6 @@ Na_object optimisation:
 * add Activate/deactivate, start and stop all sounds
 
 
-
-
-
-
-
-! pas de camera et pas de light (surtout pas directional)
 ## Importing it into a NewAtlantis SPACE
 
 ## Sharing and playing with guests
