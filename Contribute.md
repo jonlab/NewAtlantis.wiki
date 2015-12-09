@@ -9,7 +9,7 @@ _You can contribute in different ways :_
 ## Create Spaces
 * Start the New Atlantis Viewer and login.
 * Go to "MyNA" tab and click on "Create a new space".
-* Select the space and start a session (Lobby -> "start server with selected space".
+* Select the space and start a session : Lobby -> "start server with selected space".
 * add objects by selecting an Asset and click on "add to space".
 
 ## Create Assets
