@@ -1,6 +1,9 @@
 # Tutorials:
 
 ## Adding a sound to an GameObject in Unity
+- Add AudioSource Unity Component to a Unity GameObject
+- Add a soundfile (.wav or .mp3)
+-
 
 ## Exporting a NewAtlantis_OBJECT
 In a Unity3D project (which includes the NewAtlantis_SDK):
@@ -13,7 +16,7 @@ In a Unity3D project (which includes the NewAtlantis_SDK):
 - Right click / Export a Na_AssetBundle dans Dossier Bundles (this menu item will only appear if the NewAtlantis_SDK is installed)
 - If not already created; create an empty folder within your unity3D project project/Bundles (next to the Assets folder)
 This folder will gather all your Na_AssetBundles and will make them visible from the viewer to upload them to the platform.
-
+![MakeAssetBundle](http://rolandcahen.eu/_LINKED_IMAGES/MakeAssetBundle.png)
 Na_object optimisation:
 * Check that your NA_OBJECT does never weigh more than 7Mo and preferably less, for the smallest OBJECTS will work best.
 * Convert .wav files in mp3 (192kbs is a good quality sound mp3)
