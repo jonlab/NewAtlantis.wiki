@@ -1,0 +1,35 @@
+_You can contribute in different ways :_
+* Create New Atlantis Spaces.
+* Create New Atlantis Assets.
+* Write a camera system. 
+* Write a Tool/instrument.
+
+# How to...
+
+## Create Spaces
+* Start the New Atlantis Viewer and login.
+* Go to "MyNA" tab and click on "Create a new space".
+* Select the space and start a session (Lobby -> "start server with selected space".
+* add objects by selecting an Asset and click on "add to space".
+
+## Create Assets
+* Start a Unity 5 project and import the New Atlantis package.
+* Create an object.
+* Create a prefab and export as an Asset Bundle. Save it to your "Bundles" directory.
+* Start the New Atlantis Viewer and login.
+* Go to "MyNA" tab and click on "import a new asset to my library".
+
+## Write a camera system.
+* Start a Unity 5 project and import the New Atlantis package.
+* Create a C# script.
+* Derive from **NACamera** instead of MonoBehaviour.
+* Implement your camera logic.
+* Attach to the Viewer GameObject in the Viewer scene and configure it.
+
+## Write a Tool/instrument.
+Start a Unity 5 project and import the New Atlantis package.
+* Create a C# script.
+* Derive from **NAToolBase** instead of MonoBehaviour.
+* Implement your tool logic. you have to override at least method **Action()**.
+* Attach to the Viewer GameObject in the Viewer scene and configure it.
+
