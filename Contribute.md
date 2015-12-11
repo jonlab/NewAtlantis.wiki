@@ -8,9 +8,10 @@ _You can contribute in different ways :_
 
 ## Create Spaces
 * Start the New Atlantis Viewer and login.
-* Go to "MyNA" tab and click on "Create a new space".
+* Go to "**MyNA**" tab and click on "**Create a new space**".
 * Select the space and start a session : Lobby -> "start server with selected space".
-* add objects by selecting an Asset and click on "add to space".
+* Add objects by selecting an Asset and click on "**add to space**".
+* You can then go to tab 'Space' to select and move/rotate/scale your object. click on **save** to validate or **revert** to cancel the change.
 
 ## Create Assets
 * Start a Unity 5 project and import the New Atlantis package.
@@ -26,7 +27,7 @@ _You can contribute in different ways :_
 * Derive from **NACamera** instead of MonoBehaviour.
 * Implement your camera logic.
 * Attach to the Viewer GameObject in the Viewer scene and configure it.
-* Test it !
+* Test it ! (You can switch camera with key 'C')
 
 ## Write a Tool/instrument.
 * Start a Unity 5 project and import the New Atlantis package.
@@ -34,4 +35,4 @@ _You can contribute in different ways :_
 * Derive from **NAToolBase** instead of MonoBehaviour.
 * Implement your tool logic. you have to override at least method **Action()**.
 * Attach to the Viewer GameObject in the Viewer scene and configure it.
-* Test it !
+* Test it ! (You can switch tool with keys 'A' and 'Z')
