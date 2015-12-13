@@ -15,7 +15,7 @@ _You can contribute in different ways :_
 
 ## Create Assets
 * Start a Unity 5 project and import the New Atlantis package.
-* Create an object. Everything should be parented to one root GameObject. Do not export your camera(s) or your light(s).
+* Create an object. Everything should be parented to one root GameObject. Pay attention to your origin (pivot point) as this will be the reference position of your object. Do not export your camera(s) or your light(s).
 * Create a prefab and export as an Asset Bundle. Save it to your "Bundles" directory. Check that the .unity3d file is under 7 MB.
 * Start the New Atlantis Viewer and login (scene is at NewAtlantis/Core/Scenes/).
 * Go to "MyNA" tab and click on "import a new asset to my library".
