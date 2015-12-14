@@ -24,3 +24,6 @@ To Visit a New Atlantis Space, you use the Main New Atlantis application called 
 
 ### Tools
 A tool is a standard built-in object that a visitor can use to do an action. Current tool list...
+
+### User created content
+One of the first usage is to simply visit existing Spaces or creating new Spaces from existing public Assets. If you want to go further, you can use Unity 5 and the New Atlantis SDK to design and build new objects.
