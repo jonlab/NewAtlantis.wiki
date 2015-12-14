@@ -6,7 +6,15 @@ New Atlantis is a shared (multi-user) online virtual world dedicated to audio ex
 
 New Atlantis is built around a few concepts :
 ### Spaces
+A space is a container for objects. Space has nothing inside at start, and has an unlimited size.
+
+### Assets/Objects
+An asset/object is any Unity3D object exported as an Asset Bundle, and that a user can export to his/her Assets library. Once put into a space at a given position/orientation/scale, we refer to it as an Object. Objects can be small or big, simple or complex.
+You can set one of your asset as public, so that everyone will be able to see it and use it in his/her own space.
+
 ### Client/server sessions
-### Objects
+
 ### Avatars
+
 ### Tools
+A tool is a standard built-in object that a visitor can use to do an action. Current tool list...
