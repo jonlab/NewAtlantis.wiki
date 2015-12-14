@@ -12,9 +12,15 @@ A space is a container for objects. Space has nothing inside at start, and has a
 An asset/object is any Unity3D object exported as an Asset Bundle, and that a user can export to his/her Assets library. Once put into a space at a given position/orientation/scale, we refer to it as an Object. Objects can be small or big, simple or complex.
 You can set one of your asset as public, so that everyone will be able to see it and use it in his/her own space.
 
-### Client/server sessions
+### Viewer
+To Visit a New Atlantis Space, you use the Main New Atlantis application called the **Viewer**. The application can be used in several modes : 
+* in standalone, you simply visit a space alone.
+* in server mode, you host a session, meaning that another Viewer somewhere in the world can connect to your session and you can perform together.
+* in client mode, you look for existing sessions and you are able to join a server session and perform with other visitors.
 
 ### Avatars
+
+### Cameras
 
 ### Tools
 A tool is a standard built-in object that a visitor can use to do an action. Current tool list...
