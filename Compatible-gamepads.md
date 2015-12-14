@@ -1,5 +1,7 @@
 ### Mac OS X
 
+_The recommended gamepad on Mac OS X for now is the Sony PS4 controller._
+
 * Sony PS4 controller
 
 https://www.playstation.com/en-us/explore/accessories/dualshock-4-wireless-controller/
