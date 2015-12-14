@@ -2,3 +2,12 @@ Sir Francis Bacon, in New Atlantis : _We have also **sound-houses**, where we pr
 
 New Atlantis full text : 
 http://www.gutenberg.org/files/2434/2434-h/2434-h.htm
+
+New Atlantis is a shared (multi-user) online virtual world dedicated to audio experimentation and practice. Unlike most online worlds where image is the primary concern, in New Atlantis sound comes first.
+
+New Atlantis is built around a few concepts :
+### Spaces
+### Client/server sessions
+### Objects
+### Avatars
+### Tools
