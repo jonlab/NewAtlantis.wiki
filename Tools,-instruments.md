@@ -12,7 +12,7 @@ _sound tools_
 * Synth:
 * Sonar: spherical or planar beam (?) that moves at a specific speed and until it reaches a max distance. The beam activates entities (plays sound ? collide ?).
 
-### Hit category
+### Hit/scrub category
 _Hit in front of the avatar with an object._
 * Wood stick
 * Hand
@@ -22,15 +22,17 @@ _Hit in front of the avatar with an object._
 
 ### Physics interaction category
 _Push, pull, grab,and other physical interactions._
-* Push : push the object in front.
-* Pull : pull the object in front.
-* Grab and move : grab and move the object in front.
-* Grab and Throw  @mouse, …. 
-           Click to grab the whole OBJECT
-           Move mouse to displace object
-           Unclick without moving to fix position 
-           Move mouse and release click to throw
-	           throwing force = relative velocity when unclick
+
+* Push : push the object in front of my Avatar.
+* Pull : pull the object in front of my Avatar.
+* Grab and move : grab and move the object in front of my Avatar.
+* Grab and Throw 
+           Click the tool button to grab the whole OBJECT
+           Move view to displace object
+           Unclick tool button without moving to fix position 
+           Release tool button in fix position to put down
+           Release tool button in motion to throw
+	           throwing force = relative velocity when button released
 
 ### Create / Throw category
 _Throw or create an object in front of the avatar (force can be higher if the user maintains the Action button longer._
