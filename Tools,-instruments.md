@@ -1,15 +1,16 @@
 ### Helps category
-_The Help is a device set to the ear that changes perception._
-* Wireless receiver : with this the avatar can listen to Wireless emitters that are nearby.
+_Helps are devices set to the ear that changes perception._
+* Wireless receiver: with this the avatar can listen to Wireless emitters that are nearby.
 * Limiter / compressor ?
 * LP filter ?
 * Reverb ?
 
-### Play Audio category
-_Plays a sound._
-* Sparkle : plays a "sparkle" short impulse sound, useful to test acoustic of spaces.
-* Honk : plays the avatar "signature" honk sound.
-* Synth ???
+### Audio category
+_sound tools_
+* Play sample: plays a sound short impulse sound, useful to test acoustic of spaces. (ex. sparkle, 808...etc.)
+* Honk: plays the avatar "signature" honk sound (ex. Peter Gena's frog).
+* Synth:
+* Sonar: wave which triggs all AudioSources around my Avatar
 
 ### Hit category
 _Hit in front of the avatar with an object._
