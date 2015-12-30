@@ -9,7 +9,7 @@ _Helps are devices set to the ear that changes perception._
 _sound tools_
 * Play sample: plays a sound short impulse sound, useful to test acoustic of spaces. (ex. sparkle, 808...etc.)
 * Honk: plays the avatar "signature" honk sound (ex. Peter Gena's frog).
-* Synth:
+* Synth: generators 
 * Sonar: spherical or planar beam (?) that moves at a specific speed and until it reaches a max distance. The beam activates entities (plays sound ? collide ?).
 
 ### Hit/scrub category
