@@ -1,1 +1,1 @@
-[[Images/ps4.png]]
+[[master/Images/ps4.png]]
