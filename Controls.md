@@ -1,2 +1,2 @@
 
-![NewAtlantis/Images/ps4.png](NewAtlantis/Images/ps4.png )
+![](Images/ps4.png)
