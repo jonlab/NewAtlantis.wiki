@@ -9,7 +9,7 @@ _Helps are devices set to the ear that changes perception._
 _sound tools_
 * Test sound: plays a sound short impulse sound among a list of existing sounds, useful to test acoustic of spaces. (ex. sparkle, 808, 100hz...etc.)
 * Honk: plays the avatar "signature" honk sound (ex. Peter Gena's frog).
-* Sonar: spherical or planar beam (?) that moves at a specific speed and until it reaches a max distance. The beam activates entities (plays sound ? collide ?).
+* Sonar: spherical beam that moves at a specific speed and until it reaches a max distance. The beam activates entities (plays sound ? collide ?). (there is also the possibility of having plannar readers)
 
 ### Hit/scrub category
 _Hit in front of the avatar with an object._
