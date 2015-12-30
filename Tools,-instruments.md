@@ -9,7 +9,6 @@ _Helps are devices set to the ear that changes perception._
 _sound tools_
 * Test sound: plays a sound short impulse sound among a list of existing sounds, useful to test acoustic of spaces. (ex. sparkle, 808, 100hz...etc.)
 * Honk: plays the avatar "signature" honk sound (ex. Peter Gena's frog).
-* Synth: generators 
 * Sonar: spherical or planar beam (?) that moves at a specific speed and until it reaches a max distance. The beam activates entities (plays sound ? collide ?).
 
 ### Hit/scrub category
@@ -38,7 +37,7 @@ _Push, pull, grab,and other physical interactions._
 _Throw or create an object in front of the avatar (force can be higher if the user maintains the Action button longer._
 * Create and put: Cube Sphere
 * Trunk : a trunk is able to record and playback a short sound.
-* Audio source / Oscillator ?
+* Synth: sound generator, continuous generator sound object
 * ...
 
 
