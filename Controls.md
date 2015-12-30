@@ -8,5 +8,9 @@
 | Square | Return | Current tool Action |
 | Triangle | C | Change camera |
 | Circle | M | Toggle GUI on/off |
+| DPad | ???TBD??? | Select current tool |
+| L1 |???TBD??? | Hold to interact with closest interactive object |
+| R1 |???TBD??? | Hold to activate the current tool extended controls |
+
 
 
