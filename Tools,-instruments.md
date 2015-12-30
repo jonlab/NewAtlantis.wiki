@@ -35,7 +35,7 @@ _Push, pull, grab,and other physical interactions._
 
 ### Create / Throw category
 _Throw or create an object in front of the avatar (force can be higher if the user maintains the Action button longer._
-* Create and put: Cube Sphere
+* Create and put: Cube, Sphere, 
 * Trunk : a trunk is able to record and playback a short sound.
 * Synth: sound generator, continuous generator sound object
 * ...
