@@ -1,2 +1,2 @@
 
-![](Images/ps4.png)
+![](/Images/ps4.png)
