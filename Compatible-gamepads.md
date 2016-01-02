@@ -12,10 +12,10 @@ https://www.playstation.com/en-us/explore/accessories/dualshock-4-wireless-contr
 http://www.thrustmaster.com/en_UK/products/dual-analog-4
 ![](http://www.thrustmaster.com/sites/default/files/imagecache/media/product/dualanalog4-product1.jpg)
 
-* Logitech F710 (with the unplug/replug wireless receiver hack).
+* Logitech F710 (with the unplug/replug wireless receiver hack). (with specific settings)
 
 ![](http://gaming.logitech.com/assets/47831/f710-gaming-gamepad-images.png)
 
 ### Windows
 
-* XBox 360 controller. (with specific settings)
+* XBox 360 controller. 
