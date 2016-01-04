@@ -1,4 +1,7 @@
 
+
+
+
 Because Unity 5.3 release change the way shaders are compiled and included into an AssetBundle , they actually can't be assigned on your material object after an AssetBundle uncompression .
 The first step to solve this problem was to use this hack : 
 
@@ -25,4 +28,5 @@ Actually , we can't do anything except to wait new Unity version release (5.4?) 
 
 ## More Documentation
 [http://forum.unity3d.com/threads/unity-5-3-beta-crashing-due-to-precompiled-shader-asset-from-an-old-unity-version.360857/](http://forum.unity3d.com/threads/unity-5-3-beta-crashing-due-to-precompiled-shader-asset-from-an-old-unity-version.360857/)
+
 [http://forum.unity3d.com/threads/loading-assets-from-assetbundles-makes-assets-appear-pink-in-editor.326541/page-2#post-2412704](http://forum.unity3d.com/threads/loading-assets-from-assetbundles-makes-assets-appear-pink-in-editor.326541/page-2#post-2412704)
