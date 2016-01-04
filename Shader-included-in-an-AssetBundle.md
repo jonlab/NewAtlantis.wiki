@@ -20,8 +20,10 @@ This is  problem for the Assets Bundle , because there are not exisiting in the 
 You have to put your shaders in your Resources folder. Then, build an app , and they will be reachable from your Assets Bundle.
 
 ## Local To Global Solution
-Include your shaders on the Gitrepository. If you don't , others users won't be able to see your objects.
-Build an app with all shaders included in the Resources folder.
+Include your shaders on the Git repository. If you don't , others users won't be able to see your objects.
+Build an app with all shaders included in the Resources folder. Sometimes , you have to reimportthe shaders 
+(rightclick on your shader in the editor ) if you use cg include shader file.
+
 
 ## Global Solution
 Actually , we can't do anything except to wait new Unity version release (5.4?) , it's not supported and it's a problem inside the engine
