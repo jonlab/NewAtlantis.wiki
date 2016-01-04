@@ -14,6 +14,7 @@ The first step to solve this problem was to use this hack :
 This line was working inside the editor , but inside a built application ,  the shaders are still missed linked.
 This is because the linking of shaders and materials are not included in the same way. In the editor , every shader and material are reachable (if they are located in your Assets project folder ) , but a build means to include just what you need in your scene ( what is assigned with your game objects in the beginning of the scene ) .
 This is  problem for the Assets Bundle , because there are not exisiting in the beginning , and downloaded dynamically.
+And this is why default material ( which is using default shading properties already included in the hack ) are still working on a built application.
 
 
 ## Local Solution
