@@ -34,4 +34,3 @@ _Rotate Around_
 
 1. ScrollClick
 1. Fallback : RightClick
-***
