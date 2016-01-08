@@ -14,3 +14,24 @@
 
 
 
+
+***
+
+**TRS_Gizmo controls**
+
+
+
+_Translate_
+
+Grab an arrow of the TRS_Gizmo to translate a gameobject through your space.
+***
+_Zoom in / Zoom out_
+
+1. Mousewheel
+1. Fallback : A | E
+***
+_Rotate Around_
+
+1. ScrollClick
+1. Fallback : RightClick
+***
