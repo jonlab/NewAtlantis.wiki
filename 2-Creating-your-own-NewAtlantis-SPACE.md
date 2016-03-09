@@ -11,6 +11,7 @@ corresponding to your OS ( Mac or PC )
 ### Launch it
 
 Launch the app :D
+![Launch the App](http://onilla30400.olympe.in/pictures/OPENAPP.png)
 
 ### Create your account
 
