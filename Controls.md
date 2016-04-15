@@ -2,7 +2,7 @@
 ![](https://raw.githubusercontent.com/jonlab/NewAtlantis/master/Images/xbox.jpg)
 ***
 | PS4 Gamepad  | XBOX Gamepad |      Mouse/Keyboard |  Description |
-|----------|:-------------:|------:|
+|----------|:-------------:|------:|----|
 | Left analog |  Left analog | Arrow keys | move forward/backward/sidewards |
 | Right analog | Right analog |    Mouse with left mouse drag   |   View (Look at) |
 | Cross | A | Space bar | Jump / fly mode |
