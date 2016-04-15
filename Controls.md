@@ -3,15 +3,15 @@
 ***
 | PS4 Gamepad  | XBOX Gamepad |      Mouse/Keyboard |  Description |
 |----------|:-------------:|------:|----|
-| Left analog |  Left analog | Arrow keys | move forward/backward/sidewards |
-| Right analog | Right analog |    Mouse with left mouse drag   |   View (Look at) |
+| Left analog stick |  Left analog stick | Arrow keys | move forward/backward/sidewards |
+| Right analog stick | Right analog stick |    Mouse with left mouse drag   |   View (Look at) |
 | Cross | A | Space bar | Jump / fly mode |
 | Square | X | Return | Current tool Action |
 | Triangle | Y | C | Change camera |
 | Circle | B | M | Toggle GUI on/off |
 | DPad | DPad | Click on the tool | Select current tool |
-| L1 | Left Shoulder | Left Shift ? | Hold to interact with closest interactive object |
-| R1 |Right Shoulder | Right Shift | Hold to activate the current tool extended controls |
+| L1 | Left trigger L1 | Left Shift | Hold to interact with closest interactive object |
+| R1 |Right trigger R1 | Right Shift | Hold to activate the current tool extended controls |
 
 
 
