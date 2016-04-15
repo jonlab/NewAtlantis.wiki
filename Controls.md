@@ -1,4 +1,5 @@
 ![](https://raw.githubusercontent.com/jonlab/NewAtlantis/master/Images/ps4.png)
+![](https://raw.githubusercontent.com/jonlab/NewAtlantis/master/Images/xbox.jpg)
 ***
 | Gamepad  |      Mouse/Keyboard |  Description |
 |----------|:-------------:|------:|
